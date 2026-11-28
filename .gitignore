@@ -1,0 +1,9 @@
+# local run outputs for the 28 Nov 2026 front page
+output/
+entry.png
+render-2811/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+notes-2811-draft.txt
